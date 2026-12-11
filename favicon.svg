@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- house filling up with equity, in the dashboard's colors; the PNG icons are rendered from this file -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f9279"/>
+      <stop offset=".55" stop-color="#1b5c4c"/>
+      <stop offset="1" stop-color="#123a31"/>
+    </linearGradient>
+    <linearGradient id="eq" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2a65a"/>
+      <stop offset="1" stop-color="#ffd08a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M32 12 L54 31 H48 V52 H16 V31 H10 Z" fill="#fff"/>
+  <rect x="16" y="38" width="32" height="14" fill="url(#eq)"/>
+</svg>
