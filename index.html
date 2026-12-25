@@ -6,122 +6,181 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Mortgage">
-<meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#10493a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f3a2f" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f3ee;--card:#fff;--tx:#1b221f;--mu:#68736d;--ac:#1f6f5c;--ac2:#d9822b;--bd:#e0ded6;--hl:#edf4f1;--hero:#1f6f5c;--ht:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121715;--card:#1c2320;--tx:#e8ece9;--mu:#98a39d;--ac:#5cc4a8;--ac2:#f0a257;--bd:#2d3733;--hl:#222d29;--hero:#183b32;--ht:#e8ece9;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#121715;--card:#1c2320;--tx:#e8ece9;--mu:#98a39d;--ac:#5cc4a8;--ac2:#f0a257;--bd:#2d3733;--hl:#222d29;--hero:#183b32;--ht:#e8ece9;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:940px;margin:0 auto;padding:16px 14px 44px}
-h1{font-size:22px;margin:0}h2{font-size:13px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu)}
-.top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin-bottom:12px}.top span{color:var(--mu);font-size:13px}
-.hero{background:var(--hero);color:var(--ht);border-radius:16px;padding:18px;margin-bottom:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.hero small{opacity:.75;display:block;font-size:12px}.hero b{font-size:30px;line-height:1.2}
-.bar{height:10px;background:rgba(255,255,255,.2);border-radius:6px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--ac2)}
-section{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.c{background:var(--hl);border-radius:10px;padding:10px}.c b{display:block;font-size:19px;line-height:1.3}.c span{font-size:12px;color:var(--mu)}.c.g b{color:var(--ac)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-label{display:block;font-size:12px;color:var(--mu)}
-input,textarea{width:100%;margin-top:3px;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit}
-button{padding:8px 14px;border:0;border-radius:8px;background:var(--ac);color:var(--bg);font:inherit;font-weight:600;cursor:pointer}
-button.x{background:none;color:var(--mu);padding:2px 8px;border:1px solid var(--bd)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.note{font-size:12.5px;color:var(--mu);margin:8px 0 0}
-ul{list-style:none;margin:10px 0 0;padding:0}li{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-top:1px solid var(--bd)}
-.sc{overflow-x:auto;max-height:420px;overflow-y:auto}
-table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}
-th,td{padding:5px 8px;text-align:right;border-bottom:1px solid var(--bd)}th:first-child,td:first-child{text-align:left}
-th{position:sticky;top:0;background:var(--card);font-size:12px;color:var(--mu)}tr.yr td{background:var(--hl)}
-summary{cursor:pointer;font-weight:600}svg{width:100%;height:auto;display:block}
-.lg{font-size:12.5px;color:var(--mu);margin-top:6px}
-:root{--bg:#f7f4ec;--card:#fffdf9;--tx:#1f2a26;--mu:#7a847e;--ac:#1f7a63;--ac2:#e08a2e;--bd:#ebe6d9;--hl:#f3f0e6;--sh:0 1px 2px rgba(40,50,40,.05),0 10px 28px -14px rgba(40,50,40,.22)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1412;--card:#18201d;--tx:#eaefec;--mu:#92a09a;--ac:#5fcdb0;--ac2:#f2a65a;--bd:#27322e;--hl:#1f2925;--sh:0 1px 2px rgba(0,0,0,.3),0 12px 30px -14px rgba(0,0,0,.65)}}
-:root[data-theme="dark"]{--bg:#0f1412;--card:#18201d;--tx:#eaefec;--mu:#92a09a;--ac:#5fcdb0;--ac2:#f2a65a;--bd:#27322e;--hl:#1f2925;--sh:0 1px 2px rgba(0,0,0,.3),0 12px 30px -14px rgba(0,0,0,.65)}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-main{padding-top:26px}
-h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;font-size:28px;letter-spacing:-.02em}
-h2{font-size:11.5px;letter-spacing:.1em;font-weight:600}
-h2::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ac2);margin-right:9px;vertical-align:middle}
-.hero{position:relative;overflow:hidden;border-radius:24px;padding:26px;color:#fff;background:radial-gradient(120% 150% at 0% 0%,#2f9279 0%,transparent 58%),linear-gradient(135deg,#123a31,#1b5c4c);box-shadow:var(--sh)}
-.hero::after{content:"";position:absolute;right:-70px;top:-90px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
-.hero>div{position:relative;z-index:1}
-.hero b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:36px;letter-spacing:-.02em}
-.hero small{opacity:.8}.hero>div>small:first-child{text-transform:uppercase;letter-spacing:.1em;font-size:11px;opacity:.7}
-.bar{height:8px;margin:12px 0 6px}.bar i{background:linear-gradient(90deg,#f2a65a,#ffd08a);border-radius:6px}
-section{border-radius:20px;padding:20px;box-shadow:var(--sh)}
-.c{background:var(--hl);border:1px solid var(--bd);border-radius:14px;padding:12px 14px}
-.c span:first-child{display:block;text-transform:uppercase;letter-spacing:.07em;font-size:10.5px;font-weight:600}
-.c b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin:2px 0}
-.c.g{border-color:var(--ac);background:linear-gradient(135deg,var(--hl),transparent 80%)}
-input,textarea{border-radius:10px;background:var(--card);transition:border-color .15s,box-shadow .15s}
-input:focus,textarea:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 22%,transparent)}
-label{font-weight:500}
-button{border-radius:999px;padding:9px 18px;transition:filter .15s,transform .1s}
-button:hover{filter:brightness(1.1)}button:active{transform:scale(.97)}
-button.x{padding:3px 12px}
-tbody tr:hover td{background:var(--hl)}tr.yr td{font-weight:600}
-tbody tr.now td{background:color-mix(in srgb,var(--ac2) 18%,var(--card));font-weight:600}tbody tr.now td:first-child{box-shadow:inset 3px 0 var(--ac2)}
-th{text-transform:uppercase;letter-spacing:.06em;font-size:10.5px}
-.sc{border-radius:12px}
-@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-section,.hero{animation:up .5s ease both}
-@media (prefers-reduced-motion:reduce){section,.hero{animation:none}}
-</style></head><body><main>
-<div class="top"><h1>Mortgage Dashboard</h1><span>Onity Mortgage · <span id="st">loading…</span></span></div>
+/* color jobs: green = principal / your plan, amber = interest, blue = anything hypothetical */
+:root{--bg:#e9efec;--card:#fff;--tx:#14241e;--mu:#54665e;--bd:#d5dfda;--hl:#f0f5f2;--field:#fff;--fb:#8fa39a;
+--ac:#0a8464;--act:#08694f;--int:#d97b16;--sc:#3a66d6;--sct:#2c52b4;--on:#fff;--band:#10493a;--gap:12px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1310;--card:#14201c;--tx:#e6eeea;--mu:#9bada5;--bd:#263630;--hl:#1b2a25;--field:#0f1916;--fb:#5b7067;
+--ac:#2fa385;--act:#62cfb1;--int:#d08430;--sc:#5b8af0;--sct:#9dbaf8;--on:#08150f;--band:#0f3a2f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1310;--card:#14201c;--tx:#e6eeea;--mu:#9bada5;--bd:#263630;--hl:#1b2a25;--field:#0f1916;--fb:#5b7067;
+--ac:#2fa385;--act:#62cfb1;--int:#d08430;--sc:#5b8af0;--sct:#9dbaf8;--on:#08150f;--band:#0f3a2f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scrollbar-color:var(--fb) transparent}
+::selection{background:color-mix(in srgb,var(--sc) 30%,transparent)}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;caret-color:var(--ac)}
+h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}
+h2{font-size:15px;font-weight:650;line-height:1.3}
+:focus-visible{outline:2px solid var(--sc);outline-offset:2px}
 
-<div class="hero">
-<div><small>Balance today</small><b id="hb"></b><small id="hbs"></small></div>
-<div><small>Paid off</small><b id="hp"></b><small id="hps"></small></div>
-<div><small>Principal paid</small><b id="hq"></b><div class="bar"><i id="hbar"></i></div><small id="hqs"></small></div>
-<div><small>Home equity</small><b id="he"></b><div class="bar"><i id="hebar"></i></div><small id="hes"></small></div>
+/* shell: what you owe and what you own */
+.band{background:var(--band);color:#fff;padding:calc(16px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px))}
+.wrap{max-width:2240px;margin:0 auto}
+.lead{display:grid;grid-template-columns:minmax(220px,1.1fr) repeat(4,minmax(0,1fr));gap:12px 28px;align-items:end}
+.brand{display:flex;gap:12px;align-items:center;align-self:center}.brand img{width:40px;height:40px;display:block}
+.brand h1{font-size:18px;font-weight:650;line-height:1.25}
+.band small{display:block;font-size:12.5px;line-height:1.4;color:#c0dacf}
+.fig b{display:block;font-size:32px;font-weight:600;line-height:1.12;letter-spacing:-.025em}
+.fig small:first-child{font-size:13px;color:#dcebe5}
+.own{display:flex;gap:2px;margin-top:14px;height:28px;border-radius:7px;overflow:hidden}
+.own div{flex:0 1 auto;min-width:0;padding:0 10px;display:flex;align-items:center;gap:7px;font-size:12.5px;white-space:nowrap;overflow:hidden;transition:flex-grow .25s cubic-bezier(.2,.8,.2,1)}
+.own b{font-weight:650}
+.own .dn{background:#a5dcc8;color:#0b3427}.own .pd{background:#5cc4a5;color:#06281d}.own .ow{background:rgba(255,255,255,.13);color:#e3f0eb}
+
+/* every secondary figure on one line */
+.stats{background:var(--card);border-bottom:1px solid var(--bd);padding:0 20px}
+#cards{display:grid;grid-template-columns:repeat(10,auto);justify-content:space-between;gap:0 16px}
+.c{padding:10px 0;min-width:0}
+.c span{display:block;font-size:12px;line-height:1.35;color:var(--mu)}
+.c b{display:block;font-size:17px;font-weight:650;line-height:1.35;letter-spacing:-.01em}
+.c.g b{color:var(--act)}
+
+main{padding:var(--gap) 20px calc(24px + env(safe-area-inset-bottom,0px))}
+.board{display:grid;gap:var(--gap);grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(330px,2.8fr) minmax(392px,3.2fr);
+grid-template-areas:"bal bal what quick" "bal bal targ quick" "bars sched extra state" "bars sched extra notes";grid-template-rows:auto auto auto 1fr}
+.p{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;min-width:0;container-type:inline-size}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-bottom:10px;min-height:26px}
+.bal{grid-area:bal}.what{grid-area:what}.targ{grid-area:targ}.quick{grid-area:quick}.bars{grid-area:bars}.sched{grid-area:sched}.extra{grid-area:extra}.state{grid-area:state}.notes{grid-area:notes}
+.note{font-size:12.5px;color:var(--mu);margin-top:10px;max-width:70ch}
+
+/* charts are drawn at their real pixel size, so type never scales */
+.plot{position:relative;flex:1;min-height:300px;border-radius:6px}.bars .plot{min-height:290px}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.plot text{font-size:12px;fill:var(--mu)}.plot .pay{fill:var(--tx);font-weight:600}
+.lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--mu)}.lg span{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:16px;height:0;border-top:2.5px solid var(--k)}.lg .d i{border-top-style:dashed;border-top-width:2px}.lg .s i{width:10px;height:10px;border:0;border-radius:2px;background:var(--k)}
+.lg [hidden]{display:none}
+.tip{position:absolute;top:0;left:0;pointer-events:none;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;box-shadow:0 6px 20px -6px rgba(5,25,18,.35);padding:8px 10px;font-size:12.5px;white-space:nowrap;visibility:hidden;z-index:2}
+.tip b{display:block;margin-bottom:3px}.tip div{display:grid;grid-template-columns:10px 1fr auto;gap:7px;align-items:center}.tip i{width:9px;height:9px;border-radius:2px;background:var(--k)}.tip em{font-style:normal;font-weight:650;text-align:right;padding-left:10px}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:1;animation:draw .45s cubic-bezier(.16,1,.3,1)}
+
+/* controls */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}.grid .w{grid-column:1/-1}
+label{display:block;font-size:12.5px;color:var(--mu);min-width:0}
+input,textarea{display:block;width:100%;min-width:0;margin-top:3px;height:34px;padding:0 9px;border:1px solid var(--fb);border-radius:7px;background:var(--field);color:var(--tx);font:inherit;font-size:14px}
+textarea{height:auto;padding:8px 9px;resize:vertical}
+input::placeholder,textarea::placeholder{color:var(--mu);opacity:1}
+input:hover,textarea:hover{border-color:var(--mu)}
+input:focus,textarea:focus{outline:2px solid var(--sc);outline-offset:-1px;border-color:var(--sc)}
+button{font:inherit;cursor:pointer}
+.go{height:34px;padding:0 14px;border:0;border-radius:7px;background:var(--ac);color:var(--on);font-weight:650;transition:filter .15s}
+:root:not([data-theme="dark"]) .go{background:var(--act)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .go{background:var(--ac)}}
+.go:hover{filter:brightness(1.12)}.go:active{filter:brightness(.94)}
+.x{padding:3px 9px;border:1px solid transparent;border-radius:6px;background:none;color:var(--mu);font-size:12.5px}
+.x:hover{border-color:var(--fb);color:var(--tx)}.x[hidden]{display:none}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:12px;border-top:1px solid var(--bd)}
+.res:empty{display:none}.res .c{padding:8px 0 2px}.res .c.g b{color:var(--sct)}
+.add{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;align-items:end}.add .go{grid-column:1/-1}
+@container (min-width:400px){.add{grid-template-columns:1fr 1fr auto}.add .go{grid-column:auto}#xl{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;align-content:start}}
+#xl,#sl{margin-top:10px}.extra ul{flex:1 1 auto;max-height:300px;overflow:auto}
+li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 0;border-top:1px solid var(--bd);min-height:36px}
+.notes textarea{flex:1;min-height:84px;margin:0}
+
+/* tables */
+table{border-collapse:collapse;width:100%}
+th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--bd);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;z-index:1;background:var(--card);font-size:12.5px;font-weight:500;color:var(--mu)}
+tbody tr:hover td{background:var(--hl)}
+tr.yr td{font-weight:650;background:var(--hl)}
+tbody tr.now td{background:color-mix(in srgb,var(--ac) 20%,var(--card));font-weight:650}
+.fill{position:relative;flex:1;min-height:290px}.fill .sc{position:absolute;inset:0;overflow:auto}
+.quick table{flex:1;font-size:13px}.quick th,.quick td{padding:4px}.quick th{white-space:normal;vertical-align:bottom;font-size:12px;line-height:1.25}.quick td:first-child{padding-left:0}.quick th:first-child{padding-left:8px}
+.sched{font-size:13.5px}.sched th,.sched td{padding:6px 7px}
+@container (max-width:479px){.sched table{font-size:13px}.sched th,.sched td{padding:6px 4px}.sched td:first-child{white-space:normal}}
+.quick tbody tr{cursor:pointer}.quick tr:last-child td{border-bottom:0}
+.quick td button{display:block;width:100%;padding:3px 0 3px 8px;border:0;border-radius:5px;background:none;color:inherit;text-align:left;line-height:1.3}
+.quick tr.on td{background:color-mix(in srgb,var(--sc) 17%,var(--card));font-weight:650}
+
+@media (max-width:1679px){
+ .board{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(388px,.82fr);grid-template-rows:none;
+ grid-template-areas:"bal bal what" "bal bal targ" "bars sched quick" "extra state notes"}
+}
+@media (max-width:1399px){#cards{grid-template-columns:repeat(5,minmax(0,1fr));justify-content:normal}.c:nth-child(n+6){padding-top:0}.res .c:nth-child(n){padding:8px 0 2px}}
+@media (max-width:1139px){
+ .board{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"bal bal" "what quick" "targ quick" "bars sched" "extra state" "notes notes"}
+ .lead{grid-template-columns:repeat(4,minmax(0,1fr))}.brand{grid-column:1/-1}.fig b{font-size:27px}
+}
+@media (max-width:759px){
+ main{padding-inline:12px}.stats{padding:4px 16px}.band{padding-inline:16px}
+ .board{grid-template-columns:minmax(0,1fr);grid-template-areas:"bal" "what" "targ" "quick" "bars" "sched" "extra" "state" "notes"}
+ .lead{grid-template-columns:1fr 1fr;gap:14px 16px;align-items:start}
+ #cards{grid-template-columns:1fr 1fr}.c:nth-child(n){padding:7px 0}
+ .own{height:60px}.own div{flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;padding:0 6px;font-size:12px;line-height:1.2;white-space:normal}
+ input,textarea{font-size:16px;height:42px}.go{height:42px}.x{min-height:36px}.quick td button{min-height:36px}
+ .p{padding:14px 12px}.sched table{font-size:12.5px}.sched th,.sched td{padding:7px 2px}.sched th{font-size:12px}.quick table{font-size:13px}.quick td:first-child{white-space:normal}.fill{min-height:400px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="band"><div class="wrap">
+<div class="lead">
+<div class="brand"><img src="favicon.svg" alt="" width="40" height="40"><div><h1>Mortgage Dashboard</h1><small>Onity Mortgage · <span id="st" role="status">loading…</span></small></div></div>
+<div class="fig"><small>Balance today</small><b id="hb"></b><small id="hbs"></small></div>
+<div class="fig"><small>Paid off</small><b id="hp"></b><small id="hps"></small></div>
+<div class="fig"><small>Principal paid</small><b id="hq"></b><small id="hqs"></small></div>
+<div class="fig"><small>Home equity</small><b id="he"></b><small id="hes"></small></div>
 </div>
+<div class="own" id="own" role="img"></div>
+</div></header>
+<section class="stats" aria-label="Key stats"><div class="wrap" id="cards"></div></section>
 
-<section><h2>Key stats</h2><div class="cards" id="cards"></div></section>
+<main class="wrap"><div class="board">
+<section class="p bal"><div class="ph"><h2>Balance over time</h2><div class="lg">
+<span class="d" style="--k:var(--mu)"><i></i>original schedule</span><span style="--k:var(--ac)"><i></i>your plan</span><span id="lgs" style="--k:var(--sc)" hidden><i></i><span id="lgt"></span></span></div></div>
+<div class="plot" id="p1" tabindex="0" role="group" aria-label="Balance over time. Use the left and right arrow keys to read each month."><div id="ch1"></div><div class="tip" role="status"></div></div></section>
 
-<section><h2>What if I pay more principal?</h2>
+<section class="p what"><div class="ph"><h2>What if I pay more principal?</h2><button class="x" id="wclr" hidden>Clear</button></div>
 <div class="grid">
-<label>One-time extra payment<input id="wl" type="number" step="any" placeholder="0"></label>
+<label>One-time extra payment<input id="wl" type="number" inputmode="decimal" step="any" placeholder="0"></label>
 <label>…made in month<input id="wlm" type="month"></label>
-<label>Extra every month<input id="wmo" type="number" step="any" placeholder="0"></label>
-<label>Extra once a year<input id="wyr" type="number" step="any" placeholder="0"></label>
-<label>Recurring starts<input id="wf" type="month"></label>
+<label>Extra every month<input id="wmo" type="number" inputmode="decimal" step="any" placeholder="0"></label>
+<label>Extra once a year<input id="wyr" type="number" inputmode="decimal" step="any" placeholder="0"></label>
+<label class="w">Recurring starts<input id="wf" type="month"></label>
 </div>
-<div class="cards" id="wres" style="margin-top:12px"></div>
-<p class="note">Compared with your current plan, including the extra payments you’ve already made.</p>
-<h2 style="margin-top:16px">Quick scenarios</h2>
-<div class="sc"><table><thead><tr><th>Scenario</th><th>Payoff</th><th>Time saved</th><th>Interest saved</th></tr></thead><tbody id="pre"></tbody></table></div></section>
+<div class="res" id="wres"></div>
+<p class="note">Compared with your current plan, including the extra payments you’ve already made.</p></section>
 
-<section><h2>Pay off by a date</h2>
-<div class="grid"><label>I want it paid off by<input id="tg" type="month"></label></div>
-<div class="cards" id="tres" style="margin-top:12px"></div>
+<section class="p targ"><div class="ph"><h2>Pay off by a date</h2></div>
+<label>I want it paid off by<input id="tg" type="month"></label>
+<div class="res" id="tres"></div>
 <p class="note">The smallest extra monthly amount, starting next month, that pays the loan off by then.</p></section>
 
-<div class="two">
-<section><h2>Extra payments made</h2>
-<div class="grid"><label>Month<input id="xm" type="month"></label><label>Amount<input id="xa" type="number" step="any" min="0"></label></div>
-<p style="margin:10px 0 0"><button id="xadd">Add payment</button></p><ul id="xl"></ul>
+<section class="p quick"><div class="ph"><h2>Quick scenarios</h2></div>
+<table><thead><tr><th>Scenario</th><th>Payoff</th><th>Time saved</th><th>Interest saved</th></tr></thead><tbody id="pre"></tbody></table></section>
+
+<section class="p bars"><div class="ph"><h2>Principal vs. interest by year</h2><div class="lg"><span class="s" style="--k:var(--ac)"><i></i>principal</span><span class="s" style="--k:var(--int)"><i></i>interest</span></div></div>
+<div class="plot" id="p2" tabindex="0" role="group" aria-label="Yearly principal and interest. Use the left and right arrow keys to read each year."><div id="ch2"></div><div class="tip" role="status"></div></div></section>
+
+<section class="p sched"><div class="ph"><h2>Payment schedule</h2></div>
+<div class="fill"><div class="sc" tabindex="0" role="region" aria-label="Payment schedule"><table><thead><tr><th>Month</th><th>Principal</th><th>Interest</th><th>Extra</th><th>Balance</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+
+<section class="p extra"><div class="ph"><h2>Extra payments made</h2></div>
+<div class="add"><label>Month<input id="xm" type="month"></label><label>Amount<input id="xa" type="number" inputmode="decimal" step="any" min="0"></label><button class="go" id="xadd">Add payment</button></div>
+<ul id="xl"></ul>
 <p class="note">Principal-only payments. Saved for every device; adding or removing asks for your password once per device.</p></section>
-<section><h2>Statement balances</h2>
-<div class="grid"><label>Statement month<input id="sm" type="month"></label><label>Principal balance<input id="sb" type="number" step="any" min="0"></label></div>
-<p style="margin:10px 0 0"><button id="sadd">Add statement</button></p><ul id="sl"></ul>
+
+<section class="p state"><div class="ph"><h2>Statement balances</h2></div>
+<div class="add"><label>Statement month<input id="sm" type="month"></label><label>Principal balance<input id="sb" type="number" inputmode="decimal" step="any" min="0"></label><button class="go" id="sadd">Add statement</button></div>
+<ul id="sl"></ul>
 <p class="note">Enter the principal balance from your Onity statement, after that month’s payment. The tracker resets to it from that month on.</p></section>
-</div>
 
-<div class="two">
-<section><h2>Balance over time</h2><div id="ch1"></div><div class="lg"><span style="color:var(--ac)">━</span> your plan &nbsp; <span style="color:var(--mu)">╌</span> original schedule</div></section>
-<section><h2>Principal vs. interest by year</h2><div id="ch2"></div><div class="lg"><span style="color:var(--ac)">■</span> principal &nbsp; <span style="color:var(--ac2)">■</span> interest</div></section>
-</div>
-
-
-<section><details open><summary>Payment schedule</summary>
-<div class="sc" style="margin-top:10px"><table><thead><tr><th>Month</th><th>Principal</th><th>Interest</th><th>Extra</th><th>Balance</th></tr></thead><tbody id="tb"></tbody></table></div></details></section>
-<section><h2>Notes</h2><textarea id="notes" rows="3" placeholder="Confirmation numbers, contacts, reminders…"></textarea></section>
-</main>
+<section class="p notes"><div class="ph"><h2 id="nh">Notes</h2></div><textarea id="notes" aria-labelledby="nh" rows="3" placeholder="Confirmation numbers, contacts, reminders…"></textarea></section>
+</div></main>
 <script>
 const $=id=>document.getElementById(id);
 // ── Your loan: edit here and redeploy. Saved browser data never overrides these. ──
@@ -177,6 +236,7 @@ function target(P,tg,f){
   return hi;
 }
 
+let G=null,PS=[],pv=null,drawn=""; // chart data, quick scenarios, the one being previewed, last scenario drawn
 let jm=null; // month the payment schedule last scrolled to
 function render(){
   const P=parts(),s0=ym(S.start),now=new Date().getFullYear()*12+new Date().getMonth();
@@ -186,9 +246,12 @@ function render(){
   const paid=S.amount-today,esc=S.total-a.pi,saved=b.int-a.int,mS=b.rows.length-a.rows.length;
   $("hb").textContent=cur(today,0);$("hbs").textContent=paidN+" of "+a.rows.length+" payments made · as of "+new Date().toLocaleDateString(undefined,{month:"short",day:"numeric"});
   $("hp").textContent=last?lab(last.d):"—";$("hps").textContent=mS>0?span(mS)+" earlier than "+(blast?lab(blast.d):""):"on the original schedule";
-  $("hq").textContent=pct(paid/S.amount);$("hbar").style.width=Math.min(100,paid/S.amount*100)+"%";$("hqs").textContent=cur(paid,0)+" of "+cur(S.amount,0);
+  $("hq").textContent=pct(paid/S.amount);$("hqs").textContent=cur(paid,0)+" of "+cur(S.amount,0);
   const eq=Math.max(0,S.price-today),ep=S.price?Math.min(1,eq/S.price):0;
-  $("he").textContent=pct(ep);$("hebar").style.width=(ep*100)+"%";$("hes").textContent=cur(eq,0)+" of "+cur(S.price,0)+" purchase price";
+  $("he").textContent=pct(ep);$("hes").textContent=cur(eq,0)+" of "+cur(S.price,0)+" purchase price";
+  const own=[["dn","Down payment",S.price-S.amount],["pd","Principal paid",Math.max(0,paid)],["ow","Still owed",today]];
+  $("own").innerHTML=own.map(o=>'<div class="'+o[0]+'" style="flex-grow:'+Math.max(0,o[2])+';flex-basis:0">'+o[1]+' <b>'+cur(o[2],0)+'</b></div>').join("");
+  $("own").setAttribute("aria-label",own.map(o=>o[1]+" "+cur(o[2],0)).join(", "));
   const cross=a.rows.find(r=>r.p>r.i),nx=a.rows.find(r=>r.d>now)||a.rows[0]||{i:0,p:0},y1=a.rows.filter(r=>r.d>now).slice(0,12).reduce((s,r)=>s+r.i,0);
   $("cards").innerHTML=card("Principal & interest",cur(a.pi),"scheduled monthly")+card("Escrow / other",cur(esc),"payment minus P&I")+
    card("Next payment split",cur(nx.p)+" / "+cur(nx.i),"principal / interest")+card("Interest, next 12 mo",cur(y1,0),"if on schedule")+
@@ -198,8 +261,13 @@ function render(){
   const ds=w2.int<a.int-0.5||w2.rows.length<a.rows.length,wl=w2.rows[w2.rows.length-1];
   $("wres").innerHTML=card("New payoff date",wl?lab(wl.d):"—",last?"was "+lab(last.d):"")+card("Time saved",span(a.rows.length-w2.rows.length),"vs. current plan",1)+
    card("Interest saved",cur(a.int-w2.int,0),"vs. current plan",1)+card("Interest total",cur(w2.int,0),"with this scenario");
-  const PR=[["+$100 every month",{mo:100}],["+$250 every month",{mo:250}],["+$500 every month",{mo:500}],["+$1,000 every month",{mo:1000}],["+$2,500 every month",{mo:2500}],["+$5,000 every month",{mo:5000}],["One extra payment a year",{yr:a.pi}],["$10,000 now",{l:10000}],["$25,000 now",{l:25000}]];
-  $("pre").innerHTML=PR.map(p=>{const q=scen(P,Object.assign({l:0,lm:"",mo:0,yr:0,f:""},p[1])),z=q.rows[q.rows.length-1];return '<tr><td>'+p[0]+'</td><td>'+(z?lab(z.d):"—")+'</td><td>'+span(a.rows.length-q.rows.length)+'</td><td>'+cur(a.int-q.int,0)+'</td></tr>'}).join("");
+  const PR=[["+$100 every month",{mo:100}],["+$250 every month",{mo:250}],["+$500 every month",{mo:500}],["+$1,000 every month",{mo:1000}],["+$2,500 every month",{mo:2500}],["+$5,000 every month",{mo:5000}],["One extra payment a year",{yr:Math.round(a.pi*100)/100}],["$10,000 now",{l:10000}],["$25,000 now",{l:25000}]];
+  PS=PR.map(p=>{const w=Object.assign({l:0,lm:"",mo:0,yr:0,f:""},p[1]);return {n:p[0],w:w,q:scen(P,w)}});
+  const fi=$("pre").contains(document.activeElement)?document.activeElement.dataset.p:null;
+  $("pre").innerHTML=PS.map((p,i)=>{const q=p.q,z=q.rows[q.rows.length-1],on=["l","lm","mo","yr","f"].every(k=>W[k]===p.w[k]);
+    return '<tr data-p="'+i+'"'+(on?' class="on"':'')+'><td><button data-p="'+i+'" aria-pressed="'+on+'">'+p.n+'</button></td><td>'+(z?lab(z.d):"—")+'</td><td>'+span(a.rows.length-q.rows.length)+'</td><td>'+cur(a.int-q.int,0)+'</td></tr>'}).join("");
+  if(fi!=null)$("pre").querySelector('button[data-p="'+fi+'"]').focus();
+  $("wclr").hidden=!(W.l||W.mo||W.yr||W.lm||W.f);
   const st=(l,x,b)=>'<tr class="yr"><td>'+l+'</td><td></td><td></td><td>'+(x?cur(x):"")+'</td><td>'+cur(b)+'</td></tr>';
   const cm=(a.rows.find(r=>r.d>=now)||{}).d; // this month's payment, or the first one if the loan hasn't started
   $("tb").innerHTML=st("Home price",0,S.price)+st("Down payment",S.price-S.amount,S.amount)+st("Paid before first payment",P.pre,a.b0)+a.rows.map(r=>{const cl=[r.d%12===0&&"yr",r.d===cm&&"now"].filter(Boolean).join(" ");
@@ -208,37 +276,98 @@ function render(){
   const nr=$("tb").querySelector("tr.now");
   if(nr&&nr.offsetParent&&jm!==now){const sc=nr.closest(".sc");
     sc.scrollTop+=nr.getBoundingClientRect().top-sc.getBoundingClientRect().top-sc.querySelector("thead").offsetHeight-nr.offsetHeight;jm=now}
-  const tg=S.tg?ym(S.tg):null,tf=Math.max(now+1,s0);
+  let tq=null;const tg=S.tg?ym(S.tg):null,tf=Math.max(now+1,s0);
   if(tg==null)$("tres").innerHTML="";
   else if(tg<tf)$("tres").innerHTML=card("Pick a later month","—","the earliest extra payment would be "+lab(tf));
   else{const x=target(P,tg,tf);
     if(x===0)$("tres").innerHTML=card("Already on track","$0","you pay off "+(last?lab(last.d):"")+" as is",1);
     else if(x==null)$("tres").innerHTML=card("Not possible","—","even paying it all in "+lab(tf)+" is too late");
-    else{const q=run(P.pre,k=>(P.m[k]||0)+(k>=tf?x:0),P.ov),z=q.rows[q.rows.length-1];
+    else{const q=run(P.pre,k=>(P.m[k]||0)+(k>=tf?x:0),P.ov),z=q.rows[q.rows.length-1];tq=q;
       $("tres").innerHTML=card("Extra each month",cur(x,0),"from "+lab(tf),1)+card("Payoff",lab(z.d),"was "+lab(last.d))+
        card("Interest saved",cur(a.int-q.int,0),"vs. current plan",1)+card("Total monthly",cur(S.total+x),"payment incl. escrow")}}
-  const li=(t,i,k)=>'<li><span>'+t+'</span><button class="x" data-k="'+k+'" data-i="'+i+'">Remove</button></li>',none='<li style="color:var(--mu)">None yet</li>';
+  const li=(t,i,k)=>'<li><span>'+t+'</span><button class="x" aria-label="Remove '+t+'" data-k="'+k+'" data-i="'+i+'">Remove</button></li>',none='<li style="color:var(--mu)">None yet</li>';
   $("xl").innerHTML=S.extras.map((e,i)=>li(lab(ym(e.m))+' · '+cur(e.a),i,"extras")).join("")||none;
   $("sl").innerHTML=S.statements.map((s,i)=>{const r=a.rows.find(r=>r.d===ym(s.m)),d=r&&r.c!=null?s.b-r.c:null;
     return li(lab(ym(s.m))+' · '+cur(s.b)+(d==null?' · not in schedule':Math.abs(d)<0.5?' · matches':' · '+cur(Math.abs(d))+(d>0?' higher':' lower')+' than calculated'),i,"statements")}).join("")||none;
   document.querySelectorAll("button.x[data-k]").forEach(b=>b.onclick=()=>{S[b.dataset.k].splice(+b.dataset.i,1);push()});
-  line(a,b,s0);bars(a);
+  G={a:a,b:b,s0:s0,now:now,w:ds?w2:null,t:tq};line();bars();
 }
-function line(a,b,s0){
-  const W=520,H=210,L=44,B=28,n=Math.max(b.rows.length,1),mx=S.amount||1,Y=v=>H-B-(v/mx)*(H-B-12);
-  const pth=(rows,st)=>"M"+L+","+Y(st).toFixed(1)+rows.map((r,i)=>" L"+(L+((i+1)/n)*(W-L-6)).toFixed(1)+","+Y(r.b).toFixed(1)).join("");
-  let g="";[0,.5,1].forEach(f=>{g+='<line x1="'+L+'" x2="'+(W-6)+'" y1="'+Y(mx*f)+'" y2="'+Y(mx*f)+'" stroke="var(--bd)"/><text x="'+(L-4)+'" y="'+(Y(mx*f)+4)+'" font-size="10" text-anchor="end" fill="var(--mu)">'+cur(mx*f/1000,0)+'k</text>'});
-  $("ch1").innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Balance over time">'+g+'<path d="'+pth(b.rows,S.amount)+'" fill="none" stroke="var(--mu)" stroke-width="2" stroke-dasharray="5 4"/><path d="'+pth(a.rows,a.b0)+'" fill="none" stroke="var(--ac)" stroke-width="2.5"/><text x="'+L+'" y="'+(H-8)+'" font-size="10" fill="var(--mu)">'+lab(s0)+'</text><text x="'+(W-6)+'" y="'+(H-8)+'" font-size="10" text-anchor="end" fill="var(--mu)">'+lab(s0+n-1)+'</text></svg>';
+const nice=mx=>{const p=Math.pow(10,Math.floor(Math.log10(mx/4||1)));return [1,2,2.5,5,10].map(k=>k*p).find(s=>mx/s<=5)};
+const kf=v=>v?"$"+(v/1000).toLocaleString(undefined,{maximumFractionDigits:1})+"k":"$0";
+const balAt=(q,d)=>d<G.s0?q.b0:(q.rows[d-G.s0]||{b:0}).b;
+// what the blue line shows: a hovered quick scenario, then your what-if, then the pay-off-by-date plan
+let last="w"; // which calculator was edited last, when both are filled in
+const hyp=()=>{if(pv!=null&&PS[pv])return {q:PS[pv].q,n:PS[pv].n};const w=G.w&&{q:G.w,n:"what if"},t=G.t&&{q:G.t,n:"pay off by "+lab(ym(S.tg))};return last==="t"?t||w:w||t};
+let X1=null,X2=null; // scales of the drawn charts, for hover
+function line(){
+  const el=$("p1"),W=el.clientWidth,H=el.clientHeight;if(!G||!W)return;
+  const a=G.a,b=G.b,h=hyp(),L=44,R=8,T=8,B=46,d0=G.s0-1,n=Math.max(b.rows.length,a.rows.length,1),mx=Math.max(S.amount,a.b0,1);
+  const X=d=>L+(d-d0)/n*(W-L-R),Y=v=>H-B-v/mx*(H-B-T),f=v=>v.toFixed(1),end=q=>q.rows.length?q.rows[q.rows.length-1].d:d0;
+  const pts=q=>[[d0,q.b0]].concat(q.rows.map(r=>[r.d,r.b])).map(p=>f(X(p[0]))+","+f(Y(p[1])));
+  let g="";const st=nice(mx);
+  for(let v=0;v<=mx+1;v+=st)g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+f(Y(v))+'" y2="'+f(Y(v))+'" stroke="var(--bd)"/><text x="'+(L-8)+'" y="'+f(Y(v)+4)+'" text-anchor="end">'+kf(v)+'</text>';
+  const ev=W<520?10:5;
+  for(let y=Math.ceil(d0/12/ev)*ev;y*12<=d0+n;y++)if(y%ev===0)g+='<text x="'+f(X(y*12))+'" y="'+(H-B+17)+'" text-anchor="middle">'+y+'</text>';
+  const pa=pts(a),x0=f(X(d0)),base=f(Y(0));
+  g+='<path d="M'+x0+','+base+'L'+pa.join("L")+'L'+f(X(end(a)))+','+base+'Z" fill="var(--ac)" opacity=".1"/>';
+  if(h)g+='<path d="M'+pa.join("L")+'L'+pts(h.q).reverse().join("L")+'Z" fill="var(--sc)" opacity=".16"/>';
+  g+='<path d="M'+pts(b).join("L")+'" fill="none" stroke="var(--mu)" stroke-width="2" stroke-dasharray="5 4"/><path d="M'+pa.join("L")+'" fill="none" stroke="var(--ac)" stroke-width="2.5" stroke-linejoin="round"/>';
+  if(h){g+='<path'+(drawn!==h.n?' class="draw"':'')+' pathLength="1" d="M'+pts(h.q).join("L")+'" fill="none" stroke="var(--sc)" stroke-width="2.5" stroke-linejoin="round"/>'}
+  drawn=h?h.n:"";
+  if(G.now>=d0&&G.now<=end(a)){const x=f(X(G.now)),y=f(Y(balAt(a,G.now)));
+    g+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="var(--ac)" stroke="var(--card)" stroke-width="2"/><text class="pay" x="'+(+x+10)+'" y="'+(+y-6)+'">Today</text>'}
+  // payoff dates sit on their own row under the years
+  const pay=(q,c,an)=>{const x=X(end(q));g+='<circle cx="'+f(x)+'" cy="'+base+'" r="5" fill="'+c+'" stroke="var(--card)" stroke-width="2"/><line x1="'+f(x)+'" x2="'+f(x)+'" y1="'+(H-B+22)+'" y2="'+(H-2)+'" stroke="'+c+'" stroke-width="2"/><text class="pay" x="'+f(x+(an==="end"?-7:7))+'" y="'+(H-6)+'" text-anchor="'+an+'">'+lab(end(q))+'</text>'};
+  const xa=X(end(a)),xb=X(end(b));
+  if(b.rows.length&&xb-xa>150)pay(b,"var(--mu)","end");
+  if(a.rows.length)pay(a,"var(--ac)",xa>W-80?"end":"start");
+  if(h&&h.q.rows.length&&end(h.q)!==end(a)){const xh=X(end(h.q));pay(h.q,"var(--sc)",xh<L+40&&xa-xh>90?"start":"end")}
+  g+='<line id="xh" y1="'+T+'" y2="'+base+'" stroke="var(--tx)" stroke-width="1" visibility="hidden"/>';
+  $("ch1").innerHTML='<svg aria-hidden="true">'+g+'</svg>';
+  $("lgs").hidden=!h;$("lgt").textContent=h?h.n:"";
+  X1={L:L,R:R,W:W,d0:d0,n:n,X:X};
 }
-function bars(a){
-  const Y={};a.rows.forEach(r=>{const y=Math.floor(r.d/12);Y[y]=Y[y]||{p:0,i:0};Y[y].p+=r.p+r.x;Y[y].i+=r.i});
-  const ys=Object.keys(Y).map(Number),W=520,H=210,L=44,B=28,mx=Math.max.apply(null,ys.map(y=>Y[y].p+Y[y].i).concat([1])),bw=(W-L-6)/Math.max(ys.length,1);
-  const Yy=v=>(v/mx)*(H-B-12);let g="";
-  ys.forEach((y,k)=>{const x=L+k*bw+1,hp=Yy(Y[y].p),hi=Yy(Y[y].i);
-    g+='<rect x="'+x.toFixed(1)+'" y="'+(H-B-hp).toFixed(1)+'" width="'+(bw-2).toFixed(1)+'" height="'+hp.toFixed(1)+'" fill="var(--ac)"/><rect x="'+x.toFixed(1)+'" y="'+(H-B-hp-hi).toFixed(1)+'" width="'+(bw-2).toFixed(1)+'" height="'+hi.toFixed(1)+'" fill="var(--ac2)"/>';
-    if(k%Math.ceil(ys.length/6)===0)g+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-10)+'" font-size="10" text-anchor="middle" fill="var(--mu)">'+y+'</text>'});
-  g+='<text x="'+(L-4)+'" y="16" font-size="10" text-anchor="end" fill="var(--mu)">'+cur(mx/1000,0)+'k</text>';
-  $("ch2").innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Yearly principal and interest">'+g+'</svg>';
+function bars(){
+  const el=$("p2"),W=el.clientWidth,H=el.clientHeight;if(!G||!W)return;
+  const Y={};G.a.rows.forEach(r=>{const y=Math.floor(r.d/12);Y[y]=Y[y]||{p:0,i:0};Y[y].p+=r.p+r.x;Y[y].i+=r.i});
+  const ys=Object.keys(Y).map(Number),L=40,R=2,T=8,B=24,mx=Math.max.apply(null,ys.map(y=>Y[y].p+Y[y].i).concat([1])),bw=(W-L-R)/Math.max(ys.length,1),w=Math.min(bw-3,34),s=v=>v/mx*(H-B-T),f=v=>v.toFixed(1);
+  let g="";const st=nice(mx);
+  for(let v=0;v<=mx;v+=st)g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+f(H-B-s(v))+'" y2="'+f(H-B-s(v))+'" stroke="var(--bd)"/><text x="'+(L-8)+'" y="'+f(H-B-s(v)+4)+'" text-anchor="end">'+kf(v)+'</text>';
+  const ev=Math.max(1,Math.ceil(42/bw));
+  ys.forEach((y,k)=>{const x=L+k*bw+(bw-w)/2,hp=s(Y[y].p),hi=Math.max(0,s(Y[y].i)-2),t=H-B-hp-2-hi,q=Math.min(3,hi,w/2);
+    g+='<g data-y="'+k+'"><rect x="'+f(x)+'" y="'+f(H-B-hp)+'" width="'+f(w)+'" height="'+f(hp)+'" fill="var(--ac)"/>'+(hi>.5?'<path d="M'+f(x)+','+f(t+hi)+'V'+f(t+q)+'q0,'+-q+' '+q+','+-q+'h'+f(w-2*q)+'q'+q+',0 '+q+','+q+'V'+f(t+hi)+'Z" fill="var(--int)"/>':'')+'</g>';
+    if(k%ev===0)g+='<text x="'+f(x+w/2)+'" y="'+(H-6)+'" text-anchor="middle">'+y+'</text>'});
+  $("ch2").innerHTML='<svg aria-hidden="true">'+g+'</svg>';
+  X2={L:L,bw:bw,ys:ys,Y:Y,W:W};
+}
+// hover, touch and arrow keys read exact values off both charts
+function tip(p,x,W,title,rows){const t=p.querySelector(".tip");
+  t.innerHTML='<b>'+title+'</b>'+rows.map(r=>'<div><i style="--k:'+r[0]+'"></i><span>'+r[1]+'</span><em>'+r[2]+'</em></div>').join("");
+  t.style.visibility="visible";const w=t.offsetWidth;t.style.transform="translate("+Math.max(0,Math.min(W-w,x+14+w>W?x-w-14:x+14))+"px,8px)"}
+function read1(i){i=Math.max(0,Math.min(X1.n,i));const d=X1.d0+i,x=X1.X(d),h=hyp(),c=$("xh");
+  c.setAttribute("x1",x);c.setAttribute("x2",x);c.setAttribute("visibility","visible");
+  tip($("p1"),x,X1.W,i?lab(d):"Before first payment",[["var(--mu)","original schedule",cur(balAt(G.b,d),0)],["var(--ac)","your plan",cur(balAt(G.a,d),0)]].concat(h?[["var(--sc)",h.n,cur(balAt(h.q,d),0)]]:[]));return i}
+function read2(k){k=Math.max(0,Math.min(X2.ys.length-1,k));const y=X2.ys[k];if(y==null)return 0;const v=X2.Y[y];
+  $("ch2").querySelectorAll("g[data-y]").forEach((g,j)=>g.style.opacity=j===k?1:.45);
+  tip($("p2"),X2.L+(k+.5)*X2.bw,X2.W,y,[["var(--int)","interest",cur(v.i,0)],["var(--ac)","principal",cur(v.p,0)]]);return k}
+function reader(id,at,show,step,first){const p=$(id);let i=null;
+  const off=()=>{i=null;p.querySelector(".tip").style.visibility="hidden";const c=$("xh");if(id==="p1"&&c)c.setAttribute("visibility","hidden");if(id==="p2")$("ch2").querySelectorAll("g[data-y]").forEach(g=>g.style.opacity="")};
+  const mv=e=>{i=show(at(e.clientX-p.getBoundingClientRect().left))};
+  p.addEventListener("pointermove",mv);p.addEventListener("pointerdown",mv);p.addEventListener("pointerleave",off);p.addEventListener("blur",off);
+  p.addEventListener("keydown",e=>{if(e.key==="Escape")return off();const k=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!k)return;e.preventDefault();i=show(i==null?first():i+k*(e.shiftKey?step:1))})}
+function preview(i){if(i!==pv){pv=i;line()}}
+function setup(){
+  reader("p1",x=>Math.round((x-X1.L)/(X1.W-X1.L-X1.R)*X1.n),read1,12,()=>G.now-X1.d0);
+  reader("p2",x=>Math.floor((x-X2.L)/X2.bw),read2,5,()=>0);
+  const t=$("pre"),row=e=>{const r=e.target.closest("tr[data-p]");return r?+r.dataset.p:null};
+  t.addEventListener("pointermove",e=>{if(e.pointerType==="mouse")preview(row(e))});t.addEventListener("pointerleave",()=>preview(null));
+  t.addEventListener("focusin",e=>{if(e.target.matches(":focus-visible"))preview(row(e))});t.addEventListener("focusout",()=>preview(null));
+  // clicking a scenario loads it into the what-if inputs; clicking it again clears it
+  const set=w=>{S.w=Object.assign({},D.w,w);pv=null;last="w";fill();render();save()};
+  t.addEventListener("click",e=>{const i=row(e);if(i!=null)set(t.rows[i].classList.contains("on")?{}:PS[i].w)});
+  ["wl","wlm","wmo","wyr","wf","tg"].forEach(i=>$(i).addEventListener("input",()=>{last=i==="tg"?"t":"w";pv=null;line()}));
+  $("wclr").onclick=()=>{set({});$("wl").focus()};
+  new ResizeObserver(()=>{line();bars()}).observe($("p1"));new ResizeObserver(bars).observe($("p2"));
 }
 
 function ck(){const m=document.cookie.match(/(?:^|; )mtd=([^;]*)/);return m?decodeURIComponent(m[1]):null}
@@ -283,7 +412,7 @@ function bind(){
 }
 async function load(){
   try{const c=ck();if(c)merge(JSON.parse(c));else{const j=localStorage.getItem("mtd");if(j)merge(JSON.parse(j))}}catch(e){}
-  fill();bind();render();pull();
+  fill();bind();setup();render();pull();
 }
 load();
 // a tab or home-screen app can stay open for days: recompute "today" whenever it comes back, and hourly
