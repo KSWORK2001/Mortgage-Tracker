@@ -153,7 +153,7 @@ tbody tr.now td{background:color-mix(in srgb,var(--ac) 20%,var(--card));font-wei
 <label class="w">Recurring starts<input id="wf" type="month"></label>
 </div>
 <div class="res" id="wres"></div>
-<p class="note">Compared with your current plan, including the extra payments you’ve already made.</p></section>
+<p class="note">Compared with your current plan, including the extra payments you’ve already made. Leave a month blank to start next month.</p></section>
 
 <section class="p targ"><div class="ph"><h2>Pay off by a date</h2></div>
 <label>I want it paid off by<input id="tg" type="month"></label>
@@ -161,7 +161,8 @@ tbody tr.now td{background:color-mix(in srgb,var(--ac) 20%,var(--card));font-wei
 <p class="note">The smallest extra monthly amount, starting next month, that pays the loan off by then.</p></section>
 
 <section class="p quick"><div class="ph"><h2>Quick scenarios</h2></div>
-<table><thead><tr><th>Scenario</th><th>Payoff</th><th>Time saved</th><th>Interest saved</th></tr></thead><tbody id="pre"></tbody></table></section>
+<table><thead><tr><th>Scenario</th><th>Payoff</th><th>Time saved</th><th>Interest saved</th></tr></thead><tbody id="pre"></tbody></table>
+<p class="note">Extra payments start next month.</p></section>
 
 <section class="p bars"><div class="ph"><h2>Principal vs. interest by year</h2><div class="lg"><span class="s" style="--k:var(--ac)"><i></i>principal</span><span class="s" style="--k:var(--int)"><i></i>interest</span></div></div>
 <div class="plot" id="p2" tabindex="0" role="group" aria-label="Yearly principal and interest. Use the left and right arrow keys to read each year."><div id="ch2"></div><div class="tip" role="status"></div></div></section>
@@ -225,9 +226,11 @@ function run(pre,xf,ov){
 function parts(){const s0=ym(S.start);let pre=S.prepaid;const m={},ov={};S.extras.forEach(e=>{const k=ym(e.m);if(k<s0)pre+=e.a;else m[k]=(m[k]||0)+e.a});
   S.statements.forEach(s=>ov[ym(s.m)]=s.b);
   return {pre:pre,m:m,ov:ov}}
-function xfn(P,w){const s0=ym(S.start),f=w.f?Math.max(ym(w.f),s0):s0,lk=w.lm?ym(w.lm):s0;
+// what-if payments with no month given start next month, never in months that have already passed
+const nextM=()=>Math.max(new Date().getFullYear()*12+new Date().getMonth()+1,ym(S.start));
+function xfn(P,w){const s0=ym(S.start),f=w.f?Math.max(ym(w.f),s0):nextM(),lk=w.lm?ym(w.lm):nextM();
   return k=>(P.m[k]||0)+(w.l&&k===lk?w.l:0)+(w.mo&&k>=f?w.mo:0)+(w.yr&&k>=f&&(k-f)%12===0?w.yr:0)}
-function scen(P,w){const s0=ym(S.start),lk=w.lm?ym(w.lm):s0;return run(P.pre+(w.l&&lk<s0?w.l:0),xfn(P,w),P.ov)}
+function scen(P,w){const s0=ym(S.start),lk=w.lm?ym(w.lm):nextM();return run(P.pre+(w.l&&lk<s0?w.l:0),xfn(P,w),P.ov)}
 // smallest whole-dollar extra per month from month f that pays off by month tg; null if even paying it all at once can't
 function target(P,tg,f){
   const go=x=>run(P.pre,k=>(P.m[k]||0)+(k>=f?x:0),P.ov),ok=q=>!q.rows.length||q.rows[q.rows.length-1].d<=tg;
